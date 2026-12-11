@@ -1,64 +1,23 @@
 # Semantic Path-HMLC
 
-<!-- ============================================================ -->
-<!-- PAPER TEMPLATE -- fill in / update the placeholders below     -->
-<!-- as the manuscript moves through review.                       -->
-<!-- ============================================================ -->
-
-> **Title:** Semantic Path-HMLC: Frozen Label Semantics and Taxonomy Graph Fusion for Single-Path Hierarchical Text Classification
+> **Title:** Semantic Path-HMLC: Complete-Path Decoding with Gated Label Semantics for Long-Tail Single-Path Hierarchical Text Classification
 >
-> **Authors:** Bao Nhan Chau¹, Phuoc Tran¹ (corresponding author)
+> **Authors:** Bao Nhan Chau¹, Phuoc Tran² (corresponding author)
 > ¹ Faculty of Information Technology, Ton Duc Thang University, Ho Chi Minh City, Vietnam
+> ² Natural Language Processing and Knowledge Discovery Research Group, Faculty of Information Technology, Ton Duc Thang University, Ho Chi Minh City, Vietnam
 >
-> **Venue / status:** `<!-- e.g. Submitted to Neurocomputing, under review -- update on acceptance -->`
-> **DOI:** `<!-- fill in once assigned -->`
-> **Preprint:** `<!-- arXiv / SSRN link, if any -->`
+> **Status:** Under review. Details will be added once the paper is accepted.
 
-<details>
-<summary><b>Abstract</b> (click to expand)</summary>
-
-> Hierarchical text classification is challenging when a taxonomy is large,
-> imbalanced, and described by short label names. We study 434,478 Vietnamese
-> news articles annotated with one of 981 valid complete paths across five
-> levels. Semantic Path-HMLC integrates frozen label-derived features,
-> taxonomy-graph propagation, shared action scoring, semantic-logit fusion,
-> and an auxiliary semantic objective. Under PhoBERT-base-v2, it achieves the
-> highest exact-path accuracy (0.7464 ± 0.0020), supported-path macro-F1
-> (0.4575 ± 0.0043), and hierarchical F1 (0.8605 ± 0.0010) among five core
-> variants over three seeds. Class balancing substantially improves macro-F1
-> at the expense of aggregate accuracy. Disabling the auxiliary loss reduces
-> all three primary metrics, whereas jointly disabling label-feature fusion,
-> semantic scoring, and auxiliary supervision improves them; thus, the
-> ablations do not establish an independent benefit from every component.
-> Across five encoders, the macro-F1 advantage over Flat persists on this
-> corpus, while exact-accuracy and hierarchical-F1 comparisons are
-> encoder-dependent. A constructed known-taxonomy class-holdout evaluation
-> achieves 0.7691 restricted-decoding accuracy on 30 unseen-test paths, but
-> full-space generalized recognition remains weak. These findings support the
-> integrated configuration as a long-tail-oriented approach for the studied
-> setting, while leaving cross-dataset generalization and open-world
-> recognition unresolved.
-
-</details>
-
-**Keywords:** Hierarchical text classification · Single-path classification · Label semantics · Taxonomy graph neural network · Long-tail classification · Zero-example generalization
-
-**Citation:**
+**Citation** (to be updated on acceptance):
 ```bibtex
-@article{chau_semantic_path_hmlc,
-  title   = {Semantic Path-HMLC: Frozen Label Semantics and Taxonomy Graph Fusion for Single-Path Hierarchical Text Classification},
-  author  = {Chau, Bao Nhan and Tran, Phuoc},
-  journal = {},   %% TODO: fill in on acceptance
-  year    = {},   %% TODO
-  volume  = {},   %% TODO
-  pages   = {},   %% TODO
-  doi     = {}    %% TODO
+@unpublished{chau_semantic_path_hmlc,
+  title  = {Semantic Path-HMLC: Complete-Path Decoding with Gated Label Semantics for Long-Tail Single-Path Hierarchical Text Classification},
+  author = {Chau, Bao Nhan and Tran, Phuoc},
+  note   = {Manuscript under review},
+  year   = {2026},
+  url    = {https://github.com/chaubaonhan/Semantic-Path-HMLC}
 }
 ```
-
-<!-- ============================================================ -->
-<!-- END PAPER TEMPLATE                                             -->
-<!-- ============================================================ -->
 
 ---
 
@@ -140,6 +99,14 @@ python tests/smoke_test_data_pipeline.py
 ```
 
 ## Data availability
+
+The metadata and annotations of BN_VNNews1072 are available at
+<https://huggingface.co/datasets/BaoNhan/BN_VNNews1072>. The article texts are
+derived from VnExpress; the authors do not claim ownership of the publisher's
+content or a right to redistribute it, so neither this repository nor the
+dataset page contains them. Requests for access to the underlying texts may be
+directed to the corresponding author and are considered case by case, subject
+to copyright and publisher terms; access cannot be guaranteed.
 
 This repository does not redistribute the underlying article corpus. To run
 the pipeline, provide your own parquet file with (at minimum) a text column

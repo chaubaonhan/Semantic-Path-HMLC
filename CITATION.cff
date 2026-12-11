@@ -1,6 +1,9 @@
 cff-version: 1.2.0
-message: "If you use this code, please cite the paper below."
-title: "Semantic Path-HMLC: Frozen Label Semantics and Taxonomy Graph Fusion for Single-Path Hierarchical Text Classification"
+message: "If you use this code, please cite the paper below. The paper is under review; this entry will be updated on acceptance."
+title: "Semantic Path-HMLC"
+version: 1.0.1
+repository-code: "https://github.com/chaubaonhan/Semantic-Path-HMLC"
+license: MIT
 authors:
   - family-names: "Chau"
     given-names: "Bao Nhan"
@@ -10,15 +13,17 @@ authors:
     given-names: "Phuoc"
     affiliation: "Ton Duc Thang University"
     orcid: "https://orcid.org/0000-0003-0793-9590"
-# TODO once accepted: fill in preferred-citation with journal/volume/pages/doi/year.
 preferred-citation:
-  type: article
-  title: "Semantic Path-HMLC: Frozen Label Semantics and Taxonomy Graph Fusion for Single-Path Hierarchical Text Classification"
+  type: unpublished
+  title: "Semantic Path-HMLC: Complete-Path Decoding with Gated Label Semantics for Long-Tail Single-Path Hierarchical Text Classification"
   authors:
     - family-names: "Chau"
       given-names: "Bao Nhan"
+      orcid: "https://orcid.org/0009-0009-5027-314X"
     - family-names: "Tran"
       given-names: "Phuoc"
-  journal: ""   # TODO
-  year: 2026    # TODO: update to the acceptance/publication year
-  doi: ""       # TODO
+      orcid: "https://orcid.org/0000-0003-0793-9590"
+  year: 2026
+  status: submitted
+  notes: "Manuscript under review."
+  url: "https://github.com/chaubaonhan/Semantic-Path-HMLC"
