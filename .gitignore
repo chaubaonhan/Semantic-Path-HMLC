@@ -5,6 +5,7 @@ data/
 # Token caches, model checkpoints, predictions, and every other run artifact.
 token_cache/
 outputs/
+outputs_r4/
 local_runs/
 *.pt
 *.npz

@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the paper below. The paper is under review; this entry will be updated on acceptance."
 title: "Semantic Path-HMLC"
-version: 1.0.1
+version: 1.1.0
 repository-code: "https://github.com/chaubaonhan/Semantic-Path-HMLC"
 license: MIT
 authors:
