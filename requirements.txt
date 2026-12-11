@@ -14,3 +14,7 @@ pyvi>=0.1        # Vietnamese word segmentation, required for PhoBERT-family enc
 
 # Optional, only used by scripts/01_tokenize_cache.py for RAM-aware worker sizing
 psutil>=5.9
+
+# Revision analyses (src/kbs_r2, src/kbs_r4)
+statsmodels>=0.14  # power analysis in kbs_r2.stats_r2
+datasets>=2        # only for the DBpedia variants (kbs_r2.dbpedia)
