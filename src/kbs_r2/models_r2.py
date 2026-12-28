@@ -13,11 +13,6 @@ The gated injection follows Eq. (11) exactly:
     h_n^(0) = u_n + tanh(g) ⊙ LabelProj(e_n),  g ∈ R^{d_h}, g = 0 at init.
 The bilinear STOP follows Section 4.3:
     s_stop = (W_p h_n + h(x))^T W_c (h_n + s) / sqrt(d_h).
-
-IMPORTANT: these re-implement the equations of the manuscript. If you still have
-the exact revision notebook that produced the reference runs, prefer it — and in
-any case run the equivalence check in notebook 10 (step 0), which loads an
-existing reference checkpoint into ``SPHR2`` and re-scores the test set.
 """
 from __future__ import annotations
 

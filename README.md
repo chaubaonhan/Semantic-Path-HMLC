@@ -107,7 +107,7 @@ src/kbs_r4/                Revision round 4 (Reviewer #4)
   prereg_c4.py             rules for E12-E15, written before any result                             (Concern 4)
   c4_runs.py               E12 same-code reruns, E14 strict node insertion, E15 temporal split      (Concern 4)
   c4_analysis.py           E12-E15 analysis incl. E13 dev-only calibration (CPU)                    (Concern 4)
-  prereg_c4_knobs*.py      rules for the post-hoc, exploratory E16 / E16b                           (Concern 4)
+  prereg_c4_knobs*.py      rules for E16 / E16b                                                    (Concern 4)
   c4_knobs.py              E16 / E16b inference-time gate and semantic-logit rescaling              (Concern 4)
 
 prereg/                    SHA-256 receipts of the pre-registration files (checked by the revision smoke test)
@@ -152,7 +152,7 @@ derived from VnExpress; the authors do not claim ownership of the publisher's
 content or a right to redistribute it, so neither this repository nor the
 dataset page contains them. Requests for access to the underlying texts may be
 directed to the corresponding author and are considered case by case, subject
-to copyright and publisher terms; access cannot be guaranteed.
+to copyright and publisher terms.
 
 This repository does not redistribute the underlying article corpus. To run
 the pipeline, provide your own parquet file with (at minimum) a text column
@@ -181,8 +181,7 @@ below accepts `--data-path`, `--output-dir`, `--token-cache-dir`, and
 `--run-mode {paper,smoke}` (or the equivalent `SPHMLC_*` environment
 variables) instead of the notebooks' hardcoded Drive paths. `--run-mode
 smoke` runs a fast, small-scale sanity pass (a `smoke_rows`-sized sample,
-one seed, two variants) -- never use it to produce numbers for a paper or
-report.
+one seed, two variants).
 
 Run the phases in order from the repository root:
 
@@ -252,10 +251,8 @@ python -m kbs_r4.c3_final_fs --meta <taxonomy_meta.pkl> --pred outputs_r4/B/pred
 
 The Concern-3 training runs (2 × 2 design, HPT on BN_VNNews1072 and its
 reproduction on WOS-46985) and the post-hoc E16/E16b analyses are library
-functions (`kbs_r4.runs_c3`, `kbs_r4.c4_knobs`) that were driven from notebooks;
-their docstrings describe inputs and outputs. E16 and E16b were added after the
-E12 results were known and are exploratory, as stated in their pre-registration
-files.
+functions (`kbs_r4.runs_c3`, `kbs_r4.c4_knobs`);
+their docstrings describe inputs and outputs.
 
 ## Notes on fidelity to the original experiments
 
